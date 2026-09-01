@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Transition Manager view — DUET (wireframe)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="header">
+  <div class="brand">QUEDERA <span>DUET</span> <span style="opacity:0.5;font-weight:400;font-size:12px;margin-left:8px">/ MSP-to-MSP wireframe (pre-stage)</span></div>
+  <div class="crumb">Incoming MSP</div>
+</div>
+<div class="nav">
+  <a href="index.html">New project</a>
+  <a href="setup.html">MSP setup</a>
+  <a href="dashboard.html">Transition dashboard</a>
+  <a href="readiness-gate.html">Readiness gate</a>
+  <a href="exit-manager.html">Exit Manager</a>
+  <a href="transition-manager.html" class="active">Transition Manager</a>
+  <a href="DECISIONS.md" class="md-link">📋 4 decisions</a>
+  <a href="data-model.md">🗄️ Data model</a>
+</div>
+<div class="container">
+<h1>Incoming MSP — BlueArc Cloud Services</h1>
+<p class="subtitle">Transition Manager: <strong>Marcus Webb</strong> · Project: Acme to BlueArc · Phase: Govern · Your role: <strong>R</strong> (responsible) on mobilisation; <strong>C</strong> (consulted) on outgoing-MSP exit.</p>
+
+<div class="callout">
+  <strong>Heads-up:</strong> when you click "Declare ready to take service", DUET runs its <strong>independent</strong> evidence audit before the gate can move to Green. Self-declaration is necessary but not sufficient.
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">Your deliverables</h3>
+  <div class="kv"><span class="k">Mobilisation plan</span><span class="tag tag-green">Validated · 2026-08-08</span></div>
+  <div class="kv"><span class="k">Service acceptance criteria</span><span class="tag tag-green">Validated · 2026-08-12</span></div>
+  <div class="kv"><span class="k">Tooling integration</span><span class="tag tag-amber">In progress · 60%</span></div>
+  <div class="kv"><span class="k">Knowledge acquisition</span><span class="tag tag-amber">In progress · 30%</span></div>
+  <div class="kv"><span class="k">Operational readiness rehearsal</span><span class="tag tag-amber">Delayed · risk R-07</span></div>
+  <div class="kv"><span class="k">Service desk onboarding</span><span class="tag tag-green">Validated · 2026-08-22</span></div>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">Your risk register (visible to you)</h3>
+  <ul class="bare">
+    <li><strong>R-07</strong> — Operational readiness rehearsal delayed pending tooling sign-off. Splitting into 2 sprints. <span class="tag tag-amber">Amber</span></li>
+    <li><strong>R-09</strong> — Customer data residency unclear for new tooling. Joint with CurrentCo. <span class="tag tag-red">Red</span></li>
+  </ul>
+  <p class="muted" style="margin-top:10px;font-size:13px">DUET independently validates every risk you raise. If you under-report, DUET's evidence audit will surface the gap.</p>
+</div>
+
+<div class="card" style="text-align:center">
+  <h3 style="margin-top:0">Declare ready to take service</h3>
+  <p class="muted">Once you click, DUET runs the independent audit. Gate moves to Green only if every evidence item validates.</p>
+  <button class="btn" style="margin-top:6px">Declare ready to take service →</button>
+</div>
+</div>
+</body>
+</html>

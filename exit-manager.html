@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Exit Manager view — DUET (wireframe)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="header">
+  <div class="brand">QUEDERA <span>DUET</span> <span style="opacity:0.5;font-weight:400;font-size:12px;margin-left:8px">/ MSP-to-MSP wireframe (pre-stage)</span></div>
+  <div class="crumb">Exiting MSP</div>
+</div>
+<div class="nav">
+  <a href="index.html">New project</a>
+  <a href="setup.html">MSP setup</a>
+  <a href="dashboard.html">Transition dashboard</a>
+  <a href="readiness-gate.html">Readiness gate</a>
+  <a href="exit-manager.html" class="active">Exit Manager</a>
+  <a href="transition-manager.html">Transition Manager</a>
+  <a href="DECISIONS.md" class="md-link">📋 4 decisions</a>
+  <a href="data-model.md">🗄️ Data model</a>
+</div>
+<div class="container">
+<h1>Exiting MSP — CurrentCo Managed Services</h1>
+<p class="subtitle">Exit Manager: <strong>Sarah Chen</strong> · Project: Acme to BlueArc · Phase: Govern · Your role: <strong>R</strong> (responsible) on exit deliverables; <strong>C</strong> (consulted) on incoming-MSP readiness.</p>
+
+<div class="callout">
+  <strong>Heads-up:</strong> when you click "Declare ready to exit", DUET runs its <strong>independent</strong> evidence audit before the gate can move to Green. Self-declaration is necessary but not sufficient.
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">Your deliverables</h3>
+  <div class="kv"><span class="k">Knowledge base export</span><span class="tag tag-green">Validated · 2026-08-15</span></div>
+  <div class="kv"><span class="k">Asset register handover</span><span class="tag tag-green">Validated · 2026-08-18</span></div>
+  <div class="kv"><span class="k">Contractual exit obligations</span><span class="tag tag-green">Validated · 2026-08-20</span></div>
+  <div class="kv"><span class="k">Customer data extraction</span><span class="tag tag-amber">In progress · 80%</span></div>
+  <div class="kv"><span class="k">Knowledge transfer sessions</span><span class="tag tag-amber">Delayed · risk R-04</span></div>
+  <div class="kv"><span class="k">30-day extension option confirmed</span><span class="tag tag-amber">Pending sign-off</span></div>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">Your risk register (visible to you)</h3>
+  <ul class="bare">
+    <li><strong>R-04</strong> — Knowledge transfer sessions behind schedule. Internal resource (Jim Patel) on annual leave week of 2026-09-08. <span class="tag tag-amber">Amber</span></li>
+    <li><strong>R-06</strong> — Customer data extraction delayed pending legal sign-off on data residency. <span class="tag tag-amber">Amber</span></li>
+  </ul>
+  <p class="muted" style="margin-top:10px;font-size:13px">DUET independently validates every risk you raise. If you under-report, DUET's evidence audit will surface the gap.</p>
+</div>
+
+<div class="card" style="text-align:center">
+  <h3 style="margin-top:0">Declare ready to exit</h3>
+  <p class="muted">Once you click, DUET runs the independent audit. Gate moves to Green only if every evidence item validates.</p>
+  <button class="btn" style="margin-top:6px">Declare ready to exit →</button>
+</div>
+</div>
+</body>
+</html>

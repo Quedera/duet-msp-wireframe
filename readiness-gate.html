@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Readiness gate — DUET (wireframe)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="header">
+  <div class="brand">QUEDERA <span>DUET</span> <span style="opacity:0.5;font-weight:400;font-size:12px;margin-left:8px">/ MSP-to-MSP wireframe (pre-stage)</span></div>
+  <div class="crumb">Step 4 of 4 · Readiness gate</div>
+</div>
+<div class="nav">
+  <a href="index.html">New project</a>
+  <a href="setup.html">MSP setup</a>
+  <a href="dashboard.html">Transition dashboard</a>
+  <a href="readiness-gate.html" class="active">Readiness gate</a>
+  <a href="exit-manager.html">Exit Manager</a>
+  <a href="transition-manager.html">Transition Manager</a>
+  <a href="DECISIONS.md" class="md-link">📋 4 decisions</a>
+  <a href="data-model.md">🗄️ Data model</a>
+</div>
+<div class="container">
+<h1>Readiness gate — Service handover</h1>
+<p class="subtitle">Project: Acme to BlueArc · Gate owner: <strong>Customer (decision)</strong> · DUET role: independent assurance + recommendation · Last reviewed: 2026-08-28</p>
+
+<div class="card">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+    <div>
+      <span class="tag tag-amber" style="font-size:14px">AMBER · 62 / 100</span>
+      <span class="muted" style="margin-left:8px">Threshold for GO: ≥80</span>
+    </div>
+    <div>
+      <button class="btn btn-secondary">Re-assess</button>
+      <button class="btn">Customer decision pending</button>
+    </div>
+  </div>
+  <div class="score-bar" style="margin-top:12px;height:12px"><div style="width:62%; background:var(--amber)"></div></div>
+  <div class="muted" style="font-size:12px;text-align:right">Red &lt; 60 — Amber &lt; 80 — Green</div>
+</div>
+
+<div class="card-row">
+  <div class="card">
+    <h3 style="margin-top:0">Evidence checklist</h3>
+    <ul class="bare checklist">
+      <li><span class="status status-pass">✓</span> Knowledge base fully exported & validated by DUET <span class="muted" style="margin-left:auto">2026-08-15</span></li>
+      <li><span class="status status-pass">✓</span> Asset register signed off by both MSPs <span class="muted" style="margin-left:auto">2026-08-18</span></li>
+      <li><span class="status status-pass">✓</span> Contractual exit obligations discharged <span class="muted" style="margin-left:auto">2026-08-20</span></li>
+      <li><span class="status status-pass">✓</span> Customer data extracted and integrity-checked <span class="muted" style="margin-left:auto">2026-08-22</span></li>
+      <li><span class="status status-pass">✓</span> Service acceptance criteria agreed <span class="muted" style="margin-left:auto">2026-08-12</span></li>
+      <li><span class="status status-warn">!</span> Tooling integration end-to-end test <span class="muted" style="margin-left:auto">in remediation</span></li>
+      <li><span class="status status-pending">·</span> Knowledge acquisition sign-off (BlueArc) <span class="muted" style="margin-left:auto">pending</span></li>
+      <li><span class="status status-pending">·</span> Operational readiness rehearsal passed <span class="muted" style="margin-left:auto">pending</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3 style="margin-top:0">DUET's independent recommendation</h3>
+    <div class="callout">
+      <strong>Do NOT proceed to cutover.</strong> Two evidence items (R-07 + tooling test) are pending remediation. Schedule re-assessment in 14 days; if Green by 2026-09-15, cutover on 2026-12-01 remains feasible.
+    </div>
+    <p class="muted" style="font-size:13px">Rationale: even though incoming-MSP self-declared ready on 2026-08-25, DUET's independent validation of evidence uncovered 2 gaps the self-declaration missed. This is exactly the pattern the MSP-to-MSP model is designed to catch.</p>
+  </div>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">Customer decision</h3>
+  <div style="display:flex;gap:10px;margin-top:6px;flex-wrap:wrap">
+    <button class="btn btn-accent">Go (override DUET)</button>
+    <button class="btn">No-Go</button>
+    <button class="btn btn-secondary">Request remediation plan</button>
+  </div>
+  <div class="callout callout-warn" style="margin-top:14px"><strong>If customer overrides</strong> an Amber / DUET-recommends-No-Go gate, the override is logged with full rationale + DUET's dissent. This is the audit trail you want for "neither side marked their own homework".</div>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">Gate history</h3>
+  <ul class="bare">
+    <li><strong>2026-08-28</strong> · Gate opened · Initial score: 62 (Amber) · DUET recommendation: do not proceed · <span class="tag tag-amber">Amber</span></li>
+    <li><strong>2026-08-12</strong> · Pre-gate dry run · Initial score: 41 (Red) · Outcome: remediation plan agreed · <span class="tag tag-red">Red</span></li>
+  </ul>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MSP-to-MSP project setup — DUET (wireframe)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="header">
+  <div class="brand">QUEDERA <span>DUET</span> <span style="opacity:0.5;font-weight:400;font-size:12px;margin-left:8px">/ MSP-to-MSP wireframe (pre-stage)</span></div>
+  <div class="crumb">Step 2 of 4 · MSP setup</div>
+</div>
+<div class="nav">
+  <a href="index.html">New project</a>
+  <a href="setup.html" class="active">MSP setup</a>
+  <a href="dashboard.html">Transition dashboard</a>
+  <a href="readiness-gate.html">Readiness gate</a>
+  <a href="exit-manager.html">Exit Manager</a>
+  <a href="transition-manager.html">Transition Manager</a>
+  <a href="DECISIONS.md" class="md-link">📋 4 decisions</a>
+  <a href="data-model.md">🗄️ Data model</a>
+</div>
+<div class="container">
+<h1>New MSP-to-MSP project</h1>
+<p class="subtitle">Capture both MSPs up-front so DUET can hold each to its own deliverables and challenge progress from above.</p>
+
+<h3>1 · Project basics</h3>
+<div class="card">
+  <div class="form-row">
+    <div><label class="label">Project name</label><input value="MSP transition — Acme to BlueArc"></div>
+    <div><label class="label">Customer</label><input value="Acme Holdings"></div>
+  </div>
+  <div class="form-row">
+    <div><label class="label">Customer sponsor</label><input value="Jane Smith, CIO"></div>
+    <div><label class="label">Target cutover date</label><input value="2026-12-01"></div>
+  </div>
+</div>
+
+<h3>2 · Exiting MSP</h3>
+<div class="card">
+  <div class="form-row">
+    <div><label class="label">Organisation</label><input value="CurrentCo Managed Services"></div>
+    <div><label class="label">Exit Manager (named)</label><input value="Sarah Chen"></div>
+  </div>
+  <div class="form-row">
+    <div><label class="label">Contract end date</label><input value="2026-11-30"></div>
+    <div><label class="label">SLA tier at hand-over</label>
+      <select><option>Gold</option><option selected>Silver</option><option>Bronze</option></select>
+    </div>
+  </div>
+  <div class="form-row single"><div><label class="label">Contractual exit obligations (free text)</label>
+    <textarea rows="2">Return of customer data, IP transfer, 30-day extension option for stabilisation, mutual NDA survival 7 years.</textarea></div></div>
+</div>
+
+<h3>3 · Incoming MSP</h3>
+<div class="card">
+  <div class="form-row">
+    <div><label class="label">Organisation</label><input value="BlueArc Cloud Services"></div>
+    <div><label class="label">Transition Manager (named)</label><input value="Marcus Webb"></div>
+  </div>
+  <div class="form-row">
+    <div><label class="label">Contract start date</label><input value="2026-12-01"></div>
+    <div><label class="label">SLA tier at go-live</label>
+      <select><option>Gold</option><option selected>Silver</option><option>Bronze</option></select>
+    </div>
+  </div>
+  <div class="form-row single"><div><label class="label">Scope of services (free text)</label>
+    <textarea rows="2">Managed cloud (Azure), service desk (24/7 L1-L3), infra monitoring, monthly patching, quarterly DR test.</textarea></div></div>
+</div>
+
+<h3>4 · DUET governance framework</h3>
+<div class="card">
+  <div class="form-row">
+    <div><label class="label">Framework</label>
+      <select><option selected>4-phase (Plan → Govern → Assure → Accept)</option><option>ITIL 4-stage adaptation</option><option>Custom</option></select>
+    </div>
+    <div><label class="label">Assurance cadence</label>
+      <select><option>Weekly</option><option selected>Bi-weekly</option><option>Monthly</option></select>
+    </div>
+  </div>
+  <div class="callout">The 4-phase framework is James's recommendation in the brief. The wireframe below assumes this — if you pick ITIL or custom, I'll re-wire the dashboard's phase rail.</div>
+</div>
+
+<div style="display:flex;gap:10px;justify-content:flex-end;margin-top:8px">
+  <button class="btn btn-secondary">Save draft</button>
+  <button class="btn btn-accent" onclick="window.location.href='dashboard.html'">Initiate transition →</button>
+</div>
+</div>
+</body>
+</html>

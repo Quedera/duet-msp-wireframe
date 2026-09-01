@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>New project — DUET (MSP-to-MSP wireframe)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="header">
+  <div class="brand">QUEDERA <span>DUET</span> <span style="opacity:0.5;font-weight:400;font-size:12px;margin-left:8px">/ MSP-to-MSP wireframe (pre-stage)</span></div>
+  <div class="crumb">Step 1 of 4 · New project</div>
+</div>
+<div class="nav">
+  <a href="index.html" class="active">New project</a>
+  <a href="setup.html">MSP setup</a>
+  <a href="dashboard.html">Transition dashboard</a>
+  <a href="readiness-gate.html">Readiness gate</a>
+  <a href="exit-manager.html">Exit Manager</a>
+  <a href="transition-manager.html">Transition Manager</a>
+  <a href="DECISIONS.md" class="md-link">📋 4 decisions</a>
+  <a href="data-model.md">🗄️ Data model</a>
+</div>
+<div class="container">
+<h1>Create a new DUET project</h1>
+<p class="subtitle">Pick the transition shape. Both flows share DUET's stage gate backbone (Initiate → Ready to Build → Ready to Release → Ready for BAU → Close); only the workstream topology and assurance rules differ.</p>
+
+<div class="card-row">
+  <div class="card">
+    <span class="tag tag-navy">Existing</span>
+    <h2 style="margin-top:8px">Standard transition</h2>
+    <p>One party hands a service to another (e.g. internal IT → new vendor). Single outgoing workstream, single incoming workstream, single readiness gate.</p>
+    <ul class="bare muted" style="margin-top:8px">
+      <li>• Customer → outgoing party → incoming party</li>
+      <li>• 5 gates, 1 readiness gate</li>
+      <li>• ~1 day to configure</li>
+    </ul>
+    <button class="btn btn-secondary" style="margin-top:10px">Use standard flow →</button>
+  </div>
+
+  <div class="card" style="border-color:var(--accent); box-shadow:0 0 0 1px var(--accent)">
+    <span class="tag tag-cyan">New · MSP-to-MSP</span>
+    <h2 style="margin-top:8px">MSP-to-MSP transition</h2>
+    <p>Customer switches from one Managed Service Provider to another. Two MSPs work in parallel; <strong>DUET sits independently above both</strong> as the customer's governance + assurance layer.</p>
+    <ul class="bare muted" style="margin-top:8px">
+      <li>• Exiting MSP (Exit Manager) + Incoming MSP (Transition Manager)</li>
+      <li>• 4-phase DUET framework: Plan → Govern → Assure → Accept</li>
+      <li>• Readiness Gate scored by DUET, not by either MSP</li>
+      <li>• Two new roles, three-layer RACI (Customer / DUET / MSPs)</li>
+    </ul>
+    <button class="btn btn-accent" style="margin-top:10px" onclick="window.location.href='setup.html'">Set up MSP-to-MSP project →</button>
+  </div>
+</div>
+
+<div class="callout callout-info">
+  <strong>The differentiator:</strong> in standard DUET, the outgoing party hands over. In MSP-to-MSP, the outgoing MSP is incentivised to make the handover fail (protects the contract); the incoming MSP is incentivised to blame the other. DUET becomes the impartial third-party scorer — neither MSP can mark their own homework.
+</div>
+
+<h2>What this wireframe covers</h2>
+<div class="card-row-3">
+  <div class="card"><h3 style="margin-top:0">Setup</h3><p class="muted">Exiting + incoming MSP identity, contract dates, SLA tier, governance framework pick.</p></div>
+  <div class="card"><h3 style="margin-top:0">Dashboard</h3><p class="muted">Single integrated view across both workstreams + DUET assurance status.</p></div>
+  <div class="card"><h3 style="margin-top:0">Readiness gate</h3><p class="muted">Evidence checklist, DUET recommendation, customer go/no-go decision.</p></div>
+</div>
+
+<p class="muted" style="margin-top:24px">Open <a href="DECISIONS.md">DECISIONS.md</a> for the 4 calls I need from you before wiring this for real. Open <a href="data-model.md">data-model.md</a> for the Prisma-style schema sketch.</p>
+</div>
+</body>
+</html>

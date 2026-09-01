@@ -1,0 +1,5 @@
+.openclaw/
+.learnings/
+.clawhub/
+.DS_Store
+*.log

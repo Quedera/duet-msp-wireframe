@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Transition dashboard — DUET (wireframe)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="header">
+  <div class="brand">QUEDERA <span>DUET</span> <span style="opacity:0.5;font-weight:400;font-size:12px;margin-left:8px">/ MSP-to-MSP wireframe (pre-stage)</span></div>
+  <div class="crumb">Step 3 of 4 · Transition dashboard</div>
+</div>
+<div class="nav">
+  <a href="index.html">New project</a>
+  <a href="setup.html">MSP setup</a>
+  <a href="dashboard.html" class="active">Transition dashboard</a>
+  <a href="readiness-gate.html">Readiness gate</a>
+  <a href="exit-manager.html">Exit Manager</a>
+  <a href="transition-manager.html">Transition Manager</a>
+  <a href="DECISIONS.md" class="md-link">📋 4 decisions</a>
+  <a href="data-model.md">🗄️ Data model</a>
+</div>
+<div class="container">
+<div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px">
+  <div>
+    <h1>MSP transition — Acme to BlueArc</h1>
+    <p class="subtitle">Customer: Acme Holdings · Cutover: 2026-12-01 (91 days) · DUET governance lead: <strong>TBC</strong></p>
+  </div>
+  <div style="text-align:right">
+    <span class="tag tag-amber">Phase: Govern</span><br>
+    <span class="muted" style="font-size:12px">Day 28 of 120</span>
+  </div>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">Readiness gate — Service handover</h3>
+  <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap">
+    <div style="flex:1;min-width:240px">
+      <div class="score-bar"><div style="width:62%; background:var(--amber)"></div></div>
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted)">
+        <span>62% — Amber</span><span>Target: ≥80% for Go</span>
+      </div>
+    </div>
+    <span class="tag tag-amber">Amber</span>
+    <a href="readiness-gate.html" class="btn btn-secondary" style="text-decoration:none">Review gate →</a>
+  </div>
+  <div class="callout callout-info" style="margin-top:14px"><strong>DUET note:</strong> 3 of 8 evidence items pending incoming-MSP validation. Recommend remediation plan before next gate review.</div>
+</div>
+
+<div class="card-row">
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+      <h3 style="margin:0">Exiting MSP · CurrentCo</h3>
+      <span class="tag tag-navy">Exit Manager: Sarah Chen</span>
+    </div>
+    <h2 style="font-size:18px;color:var(--text);margin:10px 0 4px">Workstream progress</h2>
+    <div class="score-bar"><div style="width:74%"></div></div>
+    <div class="muted" style="font-size:12px">74% complete · 7 of 11 deliverables submitted</div>
+    <ul class="bare" style="margin-top:14px">
+      <li>✓ Knowledge base export (validated)</li>
+      <li>✓ Asset register handover (validated)</li>
+      <li>✓ Contractual exit obligations (validated)</li>
+      <li>⏳ Customer data extraction (in progress)</li>
+      <li>⚠ Knowledge transfer sessions (delayed — see risk R-04)</li>
+    </ul>
+    <a href="exit-manager.html" style="display:inline-block;margin-top:10px;font-size:13px">Open Exit Manager view →</a>
+  </div>
+
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+      <h3 style="margin:0">Incoming MSP · BlueArc</h3>
+      <span class="tag tag-navy">Transition Manager: Marcus Webb</span>
+    </div>
+    <h2 style="font-size:18px;color:var(--text);margin:10px 0 4px">Workstream progress</h2>
+    <div class="score-bar"><div style="width:48%; background:var(--amber)"></div></div>
+    <div class="muted" style="font-size:12px">48% complete · 5 of 13 deliverables submitted</div>
+    <ul class="bare" style="margin-top:14px">
+      <li>✓ Mobilisation plan (validated)</li>
+      <li>✓ Service acceptance criteria (validated)</li>
+      <li>⏳ Tooling integration (in progress — 60%)</li>
+      <li>⏳ Knowledge acquisition (in progress — 30%)</li>
+      <li>⚠ Operational readiness rehearsal (delayed — see risk R-07)</li>
+    </ul>
+    <a href="transition-manager.html" style="display:inline-block;margin-top:10px;font-size:13px">Open Transition Manager view →</a>
+  </div>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">DUET assurance layer</h3>
+  <div class="card-row">
+    <div>
+      <div class="kv"><span class="k">Independent risk validation</span><span class="tag tag-green">4 / 4 challenged</span></div>
+      <div class="kv"><span class="k">Evidence audit (last 14 days)</span><span class="tag tag-amber">2 challenges raised</span></div>
+      <div class="kv"><span class="k">Cross-MSP dependencies</span><span class="tag tag-amber">3 open</span></div>
+    </div>
+    <div>
+      <div class="kv"><span class="k">Integrated plan version</span><span>v0.7 (3 MSP conflicts resolved)</span></div>
+      <div class="kv"><span class="k">Customer briefing pack</span><span class="tag tag-green">v0.4 sent 2026-08-28</span></div>
+      <div class="kv"><span class="k">Next DUET review</span><span>2026-09-08 14:00 BST</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">Open risks (R-04, R-07 flagged above)</h3>
+  <ul class="bare">
+    <li><strong>R-04</strong> — Knowledge transfer sessions behind schedule (CurrentCo) · Owner: Sarah Chen · DUET challenge: extend daily standup cadence
+        <span class="tag tag-amber" style="margin-left:6px">Amber</span></li>
+    <li><strong>R-07</strong> — Operational readiness rehearsal delayed pending tooling sign-off (BlueArc) · Owner: Marcus Webb · DUET challenge: split rehearsal into 2 sprints
+        <span class="tag tag-amber" style="margin-left:6px">Amber</span></li>
+    <li><strong>R-09</strong> — Customer data residency unclear for new tooling (BlueArc) · Owner: Marcus Webb + DUET · Status: in remediation
+        <span class="tag tag-red" style="margin-left:6px">Red</span></li>
+  </ul>
+</div>
+</div>
+</body>
+</html>
