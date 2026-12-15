@@ -47,4 +47,4 @@ Wireframe assumptions (my lean — see `DECISIONS.md` for alternatives):
 
 Once Craig weighs in on the 4 decisions, I'll wire the schema to live DUET (`prisma/schema.prisma` + migration) and add the new screens to the existing frontend. Estimated effort: ~3–4 days for a functional MVP.
 
-This wireframe lives in `service-transition-duo/wireframes/msp-to-msp/` and is pushed to GitHub on a feature branch so Craig + James can review.
+This wireframe lives in `DUET/wireframes/msp-to-msp/` and is pushed to GitHub on a feature branch so Craig + James can review.

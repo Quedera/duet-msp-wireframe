@@ -6,7 +6,7 @@ This is the pre-stage I promised: 6 HTML screens + a data-model sketch, so you c
 
 Open `index.html` in a browser. Click through the nav: New project → MSP setup → Transition dashboard → Readiness gate → Exit Manager → Transition Manager. The screens are mock-up but the flows are real.
 
-Source files at: `service-transition-duo/wireframes/msp-to-msp/` (also pushed to GitHub on branch `feature/msp-to-msp-wireframe`).
+Source files at: `DUET/wireframes/msp-to-msp/` (also pushed to GitHub on branch `feature/msp-to-msp-wireframe`).
 
 ---
 
